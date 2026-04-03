@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background-image: url("https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.left-panel,
+.right-panel {
+  width: 20%;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.left-panel h2,
+.right-panel h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.main-content {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.overlay-card {
+  width: 100%;
+  max-width: 700px;
+  min-height: 700px;
+  background: rgba(30, 30, 30, 0.65);
+  color: white;
+  border-radius: 20px;
+  text-align: center;
+  padding: 40px 30px;
+}
+
+.overlay-card h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.overlay-card p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.overlay-card h2 {
+  margin-bottom: 20px;
+}
+
+.attribute-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.attribute-buttons button,
+.discover-btn,
+.ban-item {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.attribute-buttons button {
+  background: white;
+}
+
+.discover-btn {
+  margin-top: 20px;
+  background: white;
+  font-size: 1.2rem;
+}
+
+.cat-image {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 18px;
+  margin-top: 20px;
+}
+
+.ban-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ban-item {
+  background: #f4b6b6;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.history-card {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.history-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
